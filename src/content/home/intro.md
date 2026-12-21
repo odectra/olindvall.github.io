@@ -6,7 +6,7 @@ Welcome to my corner of the internet. If you want to learn more about me, this i
 
 I mostly created this to collect my thoughts, and experiment with coding using AI. It's very much a work in progress (that's the whole point). 
 
-Under [Reflections](/reflections) you'll find blog-like posts about topics about things I've been thinking about lately. It could be the background story behind why I built a specific tool, or reflections about career and life in general.   
+Under [Reflections](/reflections) you'll find blog-like posts about things I've been thinking about lately. It could be the background story behind why I built a specific tool, or reflections about career and life in general.   
 
 If you're curious about other parts of my life, you can find me on [LinkedIn](https://www.linkedin.com/in/oskar-lindvall-35735854/), follow me on [Strava](https://www.strava.com/athletes/46830295) for how I stay active, and [Goodreads](https://www.goodreads.com/user/show/127870918-oskar-lindvall) for what I'm currently reading. 
 
