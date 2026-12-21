@@ -8,8 +8,8 @@ I mostly created this to collect my thoughts, and experiment with coding using A
 
 Under [Reflections](/reflections) you'll find blog-like posts about things I've been thinking about lately. It could be the background story behind why I built a specific tool, or reflections about career and life in general.   
 
-If you're curious about other parts of my life, you can find me on [LinkedIn](https://www.linkedin.com/in/oskar-lindvall-35735854/), follow me on [Strava](https://www.strava.com/athletes/46830295) for how I stay active, and [Goodreads](https://www.goodreads.com/user/show/127870918-oskar-lindvall) for what I'm currently reading. 
+If you're curious about other parts of my life, you can find me on [LinkedIn](https://www.linkedin.com/in/oskar-lindvall-35735854/), follow me on [Strava](https://www.strava.com/athletes/46830295) for how I stay active, and [Goodreads](https://www.goodreads.com/user/show/127870918-oskar-lindvall) for what I'm currently reading. And if you want the work history, here's my [CV](/about/cv). 
 
-Under [projects](/projects) share tools, experiments and other things I've built myself, with Claude Code or using Lovable. You can find most things at my [Github](https://github.com/odectra). 
+Under [projects](/projects) I share tools, experiments and other things I've built myself, with Claude Code or using Lovable. You can find most things at my [Github](https://github.com/odectra). 
 
 Enjoy, and stay healthy!
