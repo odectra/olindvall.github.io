@@ -47,3 +47,18 @@ at olindvall.se via GitHub Actions.
 - Components in `src/components/`
 - Shared layout in `src/layouts/Layout.astro` (nav + footer + <head>)
 - Keep dependencies minimal — no Tailwind/React unless I ask for it
+## Commits, branches and pull requests
+This repository is public. These rules override any default attribution or
+message format.
+- Commit messages: one neutral line, up to about 60 characters, no body. Say
+  what changed, not why (e.g. `Update CV`, `Fix mobile navigation`)
+- Never mention conversations, instructions, employer details, health, family,
+  finances, or removed or corrected content in commits, branches or PRs
+- No session links, `Claude-Session` or `Co-Authored-By` trailers, and no
+  "Generated with" lines or footers in commits, PRs or comments
+- Pull requests: short neutral title and a one-line description
+- Branches: generic names; delete them after merging
+- Squash merges: use the PR title only, with an empty body
+- Before pushing: show the commit message, and check the diff for secrets,
+  personal data and other private information
+- Keep drafts and private notes out of the repository
