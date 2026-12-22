@@ -2,9 +2,9 @@
 title: Hi, I'm Oskar Lindvall! 👋
 ---
 
-Welcome to my corner of the internet. If you want to learn more about me, this is a good place to start. 
+Welcome! If you want to learn more about me, this is a good place to start. 
 
-I mostly created this to collect my thoughts, and experiment with coding using AI. It's very much a work in progress (that's the whole point). 
+I created this page to collect my thoughts, and experiment with coding using AI. It's very much a work in progress (that's the whole point). 
 
 Under [Reflections](/reflections) you'll find blog-like posts about things I've been thinking about lately. It could be the background story behind why I built a specific tool, or reflections about career and life in general.   
 
